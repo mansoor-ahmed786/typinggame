@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sunny Cat Typing</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <section class="top-bar" aria-label="Game score and level">
+        <div>
+          <span class="label">Score</span>
+          <strong id="score">0</strong>
+        </div>
+        <div>
+          <span class="label">Level</span>
+          <strong id="level">1</strong>
+        </div>
+        <div>
+          <span class="label">Lives</span>
+          <strong id="lives">5</strong>
+        </div>
+      </section>
+
+      <section class="play-area" id="playArea" aria-label="Typing game area">
+        <div class="sun" aria-hidden="true"></div>
+        <div class="cloud cloud-one" aria-hidden="true"></div>
+        <div class="cloud cloud-two" aria-hidden="true"></div>
+        <div class="word-layer" id="wordLayer"></div>
+        <div class="ground-line" aria-hidden="true"></div>
+      </section>
+
+      <section class="controls" aria-label="Typing controls">
+        <div class="mascot-wrap" aria-hidden="true">
+          <div class="spark spark-one"></div>
+          <div class="spark spark-two"></div>
+          <div class="cat" id="catMascot">
+            <div class="ear left-ear"></div>
+            <div class="ear right-ear"></div>
+            <div class="head">
+              <div class="eye left-eye"></div>
+              <div class="eye right-eye"></div>
+              <div class="nose"></div>
+              <div class="mouth"></div>
+              <div class="whisker whisker-left-one"></div>
+              <div class="whisker whisker-left-two"></div>
+              <div class="whisker whisker-right-one"></div>
+              <div class="whisker whisker-right-two"></div>
+            </div>
+            <div class="body"></div>
+            <div class="tail"></div>
+          </div>
+        </div>
+
+        <div class="input-panel">
+          <label for="typingInput">Type the falling word</label>
+          <input
+            id="typingInput"
+            type="text"
+            autocomplete="off"
+            autocapitalize="none"
+            spellcheck="false"
+            inputmode="text"
+            aria-describedby="statusText"
+          />
+          <div class="actions">
+            <button id="startButton" type="button">Start</button>
+            <button id="resetButton" type="button">Reset</button>
+          </div>
+          <p id="statusText" class="status">Press Start and help Sunny Cat catch words.</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
